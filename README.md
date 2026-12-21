@@ -24,7 +24,7 @@ A simple offline navigation map for the Garmin Instinct 3. See where you are, sa
 
 ## Supported devices
 
-Garmin Instinct 3 (AMOLED 45 mm, AMOLED 50 mm, Solar 45 mm).
+Garmin Instinct 3: Solar 45 mm / 50 mm, Solar Tactical 45 mm / 50 mm, AMOLED 45 mm and AMOLED 50 mm.
 
 ## Install
 
