@@ -24,13 +24,13 @@ A simple offline navigation map for the Garmin Instinct 3. See where you are, sa
 
 ## Menu
 
-Hold **Up** to open it. The cross in the middle of the screen is the point the menu items use.
+Hold **Up** to open it. The crosshair in the middle of the screen is the point the menu items use.
 
-- **Save Home:** stores the cross position as Home.
+- **Save Home:** stores the crosshair position as Home.
 - **Go to Home:** moves the map to Home.
 - **Line to Home:** toggle; draws a dotted line from your GPS position to Home.
-- **Add Flag / Remove Flag:** drops a flag at the cross, or removes the flag under it (up to 20).
-- **Show Coordinates:** toggle; shows the latitude, longitude and military grid (MGRS) reference of the cross at the bottom of the screen.
+- **Add Flag / Remove Flag:** drops a flag at the crosshair, or removes the flag under it (up to 20).
+- **Show Coordinates:** toggle; shows the latitude, longitude and military grid (MGRS) reference of the crosshair at the bottom of the screen.
 
 ## Supported devices
 
