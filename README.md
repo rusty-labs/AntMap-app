@@ -37,7 +37,7 @@ Menu items appear only when they can be used: Go to Home needs a saved Home, Lin
 
 ## Supported devices
 
-Garmin Instinct 3: Solar 45 mm / 50 mm, Solar Tactical 45 mm / 50 mm, AMOLED 45 mm and AMOLED 50 mm.
+Garmin Instinct 3: Solar 45 mm / 50 mm, Solar Tactical 45 mm / 50 mm. AMOLED models are not supported yet; support is planned for future releases.
 
 ## Install
 
