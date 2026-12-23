@@ -10,8 +10,8 @@ A simple offline navigation map for the Garmin Instinct 3. See where you are, sa
 - World continent outlines, with a globe view when fully zoomed out
 - Capital cities, scale bar (km/m or mi/yd, following the watch setting)
 - GPS position with a heading tick (the heading comes from GPS, so it updates only while moving)
-- Save Home, Go to Home, dotted line to Home
-- Up to 20 flags
+- Save Home, Go to Home, dotted line to Home with distance and direction
+- Up to 20 flags, with a jump to the next one
 - Starts at your last known position, or at Home
 
 ## Controls
@@ -28,8 +28,11 @@ Hold **Up** to open it. The crosshair in the middle of the screen is the point t
 
 - **Save Home:** stores the crosshair position as Home.
 - **Go to Home:** moves the map to Home.
-- **Line to Home:** toggle; draws a dotted line from your GPS position to Home.
-- **Add Flag / Remove Flag:** drops a flag at the crosshair, or removes the flag under it (up to 20).
+- **Line to Home:** toggle; draws a dotted line from your GPS position to Home and shows the distance and direction (azimuth) to Home at the bottom of the screen.
+- **Add/Remove Flag:** drops a flag at the crosshair, or removes the flag under it (up to 20).
+- **Go to Next Flag:** moves the map to the next flag, in the order they were added, keeping the zoom.
+
+Menu items appear only when they can be used: Go to Home needs a saved Home, Line to Home also needs a GPS position, and Go to Next Flag needs at least one flag.
 - **Show Coordinates:** toggle; shows the latitude, longitude and military grid (MGRS) reference of the crosshair at the bottom of the screen.
 
 ## Supported devices
